@@ -1,6 +1,7 @@
 import 'package:go_router/go_router.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:qrcode/models/product.dart';
+import 'package:qrcode/pages/refister.dart';
 
 import '../pages/home.dart';
 import '../pages/products.dart';
@@ -61,6 +62,11 @@ final router = GoRouter(
       path: '/login',
       name: Routes.login,
       builder: (context, state) => LoginPage(),
+    ),
+    GoRoute(
+      path: '/register',
+      name: Routes.register,
+      builder: (context, state) => RegisterPage(),
     ),
   ],
 );

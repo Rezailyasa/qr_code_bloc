@@ -40,6 +40,11 @@ class LoginPage extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 20),
+          TextButton(
+              onPressed: () {
+                context.go('/register');
+              },
+              child: Text('das')),
           ElevatedButton(
             onPressed: () {
               // proses login

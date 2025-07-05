@@ -7,4 +7,5 @@ abstract class Routes {
   static const addProduct = 'addProduct';
   static const error = 'error';
   static const login = 'login';
+  static const register = 'register';
 }
