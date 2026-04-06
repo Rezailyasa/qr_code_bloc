@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:qrcode/routes/router.dart';
+import '../routes/router.dart';
 
 import '../bloc/bloc.dart';
 

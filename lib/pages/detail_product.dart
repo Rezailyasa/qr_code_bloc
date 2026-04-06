@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:qrcode/bloc/bloc.dart';
-import 'package:qrcode/models/product.dart';
+import '../bloc/bloc.dart';
+import '../models/product.dart';
 import 'package:qr_flutter/qr_flutter.dart';
-import 'package:qrcode/routes/router.dart';
+import '../routes/router.dart';
 
 class DetailProductPage extends StatelessWidget {
   DetailProductPage(this.id, this.product, {super.key});

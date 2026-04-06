@@ -3,8 +3,8 @@ import 'package:firebase_core/firebase_core.dart';
 
 import 'firebase_options.dart';
 
-import './routes/router.dart';
-import './bloc/bloc.dart';
+import 'routes/router.dart';
+import 'bloc/bloc.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

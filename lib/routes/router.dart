@@ -1,7 +1,7 @@
 import 'package:go_router/go_router.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:qrcode/models/product.dart';
-import 'package:qrcode/pages/refister.dart';
+import '../models/product.dart';
+import '../pages/refister.dart';
 
 import '../pages/home.dart';
 import '../pages/products.dart';

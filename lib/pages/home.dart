@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:qrcode/bloc/bloc.dart';
-import 'package:qrcode/routes/router.dart';
+import '../bloc/bloc.dart';
+import '../routes/router.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});

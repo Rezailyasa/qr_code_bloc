@@ -1,6 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
-import 'package:qrcode/models/product.dart';
+import '../models/product.dart';
 import 'package:qr_flutter/qr_flutter.dart';
 import '../bloc/bloc.dart';
 import '../routes/router.dart';
@@ -91,7 +91,7 @@ class ProductsPage extends StatelessWidget {
                             ],
                           ),
                         ),
-                        Container(
+                        SizedBox(
                           height: 50,
                           width: 50,
                           child: QrImageView(

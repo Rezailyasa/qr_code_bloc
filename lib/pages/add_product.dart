@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:qrcode/bloc/bloc.dart';
-import 'package:qrcode/routes/router.dart';
+import '../bloc/bloc.dart';
+import '../routes/router.dart';
 
 class AddProductPage extends StatelessWidget {
   AddProductPage({super.key});
@@ -93,7 +93,9 @@ class AddProductPage extends StatelessWidget {
                 }
               },
               builder: (context, state) {
-                return Text(state is ProductStateLoadingAdd ? "LOADING..." : "ADD PRODUCT");
+                return Text(state is ProductStateLoadingAdd
+                    ? "LOADING..."
+                    : "ADD PRODUCT");
               },
             ),
           ),
